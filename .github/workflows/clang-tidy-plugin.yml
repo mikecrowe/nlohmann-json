@@ -6,6 +6,7 @@ on:
       - develop
       - master
       - release/*
+      - mac/*
     paths:
       - tools/clang_tidy_plugin/**
       - tests/clang_tidy_plugin/**
